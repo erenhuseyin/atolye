@@ -1,0 +1,202 @@
+{
+  "scale": 2,
+  "sprites": [
+    {
+      "file": "ac-side.png",
+      "width": 192,
+      "height": 116,
+      "scale": 2
+    },
+    {
+      "file": "chair.png",
+      "width": 65,
+      "height": 116,
+      "scale": 2
+    },
+    {
+      "file": "coat-flat.png",
+      "width": 92,
+      "height": 93,
+      "scale": 2
+    },
+    {
+      "file": "coat-hanging.png",
+      "width": 114,
+      "height": 168,
+      "scale": 2
+    },
+    {
+      "file": "icons.png",
+      "width": 552,
+      "height": 92,
+      "scale": 2,
+      "frameWidth": 92,
+      "frameHeight": 92
+    },
+    {
+      "file": "machine-table.png",
+      "width": 225,
+      "height": 168,
+      "scale": 2
+    },
+    {
+      "file": "ortaci-idle.png",
+      "width": 1328,
+      "height": 175,
+      "scale": 2,
+      "frameWidth": 166,
+      "frameHeight": 175,
+      "baselineOffset": 4
+    },
+    {
+      "file": "ortaci-walk.png",
+      "width": 896,
+      "height": 176,
+      "scale": 2,
+      "frameWidth": 112,
+      "frameHeight": 176,
+      "baselineOffset": 4
+    },
+    {
+      "file": "ortaci-work.png",
+      "width": 768,
+      "height": 175,
+      "scale": 2,
+      "frameWidth": 96,
+      "frameHeight": 175,
+      "baselineOffset": 4
+    },
+    {
+      "file": "piece-single.png",
+      "width": 68,
+      "height": 45,
+      "scale": 2
+    },
+    {
+      "file": "piece-stack.png",
+      "width": 80,
+      "height": 82,
+      "scale": 2
+    },
+    {
+      "file": "pvc-window.png",
+      "width": 1160,
+      "height": 240,
+      "scale": 2
+    },
+    {
+      "file": "tea-corner.png",
+      "width": 235,
+      "height": 176,
+      "scale": 2
+    },
+    {
+      "file": "worker-a-idle.png",
+      "width": 1072,
+      "height": 175,
+      "scale": 2,
+      "frameWidth": 134,
+      "frameHeight": 175,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-a-walk.png",
+      "width": 880,
+      "height": 176,
+      "scale": 2,
+      "frameWidth": 110,
+      "frameHeight": 176,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-a-work.png",
+      "width": 880,
+      "height": 174,
+      "scale": 2,
+      "frameWidth": 110,
+      "frameHeight": 174,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-b-idle.png",
+      "width": 1104,
+      "height": 175,
+      "scale": 2,
+      "frameWidth": 138,
+      "frameHeight": 175,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-b-walk.png",
+      "width": 880,
+      "height": 179,
+      "scale": 2,
+      "frameWidth": 110,
+      "frameHeight": 179,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-b-work.png",
+      "width": 832,
+      "height": 175,
+      "scale": 2,
+      "frameWidth": 104,
+      "frameHeight": 175,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-c-idle.png",
+      "width": 1024,
+      "height": 174,
+      "scale": 2,
+      "frameWidth": 128,
+      "frameHeight": 174,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-c-walk.png",
+      "width": 864,
+      "height": 175,
+      "scale": 2,
+      "frameWidth": 108,
+      "frameHeight": 175,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-c-work.png",
+      "width": 832,
+      "height": 174,
+      "scale": 2,
+      "frameWidth": 104,
+      "frameHeight": 174,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-d-idle.png",
+      "width": 1072,
+      "height": 175,
+      "scale": 2,
+      "frameWidth": 134,
+      "frameHeight": 175,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-d-walk.png",
+      "width": 928,
+      "height": 182,
+      "scale": 2,
+      "frameWidth": 116,
+      "frameHeight": 182,
+      "baselineOffset": 4
+    },
+    {
+      "file": "worker-d-work.png",
+      "width": 768,
+      "height": 175,
+      "scale": 2,
+      "frameWidth": 96,
+      "frameHeight": 175,
+      "baselineOffset": 4
+    }
+  ]
+}

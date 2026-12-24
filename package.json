@@ -1,0 +1,27 @@
+{
+  "name": "atolye",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n collector,web \"tsx watch src/collector/server.ts\" \"vite\"",
+    "collector": "tsx src/collector/server.ts",
+    "web": "vite",
+    "build": "vite build",
+    "app": "scripts/build-app.sh",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "concurrently": "^9.1.2",
+    "sharp": "^0.35.6",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.8"
+  },
+  "dependencies": {
+    "phaser": "^4.3.0"
+  }
+}

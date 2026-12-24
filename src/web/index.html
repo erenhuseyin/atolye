@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atölye</title>
+    <link rel="preload" href="/sprites/manifest.json" as="fetch" crossorigin="anonymous" />
+    <link rel="stylesheet" href="./game.css" />
+  </head>
+  <body>
+    <div id="game-root" class="game-root"></div>
+    <div id="boot-overlay" class="boot-overlay" role="status" aria-live="polite">
+      <span class="boot-overlay-box">atölye hazırlanıyor…</span>
+    </div>
+
+    <div class="hud-bar">
+      <span class="hud-title">atölye</span>
+      <span id="demo-badge" class="hud-demo hidden">DEMO</span>
+      <span id="conn-status" class="hud-conn connecting">bağlanıyor…</span>
+      <button
+        id="notify-toggle"
+        type="button"
+        class="hud-notify hidden"
+        aria-pressed="false"
+      >
+        bildirim: açık
+      </button>
+      <button id="ledger-button" type="button" class="hud-notify hud-ledger">defter</button>
+      <span class="hud-legend" aria-label="Model renkleri">
+        <span class="hud-legend-item"><span class="hud-dot dot-claude"></span>Claude</span>
+        <span class="hud-legend-item"><span class="hud-dot dot-gemini"></span>Gemini (Neon)</span>
+        <span class="hud-legend-item"><span class="hud-dot dot-gpt"></span>GPT (Codex)</span>
+        <span class="hud-legend-item"><span class="hud-dot dot-unknown"></span>bilinmeyen</span>
+      </span>
+      <span class="hud-hint">D: defter · L: liste · tekerlek: yakınlaştır · sürükle: gez</span>
+    </div>
+
+    <div id="list-overlay" class="list-overlay hidden">
+      <span>Liste görünümü:</span>
+      <a href="./list.html">Listeyi aç →</a>
+    </div>
+
+    <div id="ledger" class="ledger-backdrop hidden"></div>
+
+    <aside id="side-panel" class="side-panel hidden" aria-label="Ayrıntılar"></aside>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
